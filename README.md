@@ -1,6 +1,6 @@
 ### Hey, I'm Jay 👋
 
-Senior Full-Stack Software Engineer at Unison.
+Senior Full-Stack Software Engineer.
 
 Building web applications, APIs, and privacy-focused software.
 
