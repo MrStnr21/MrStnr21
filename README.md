@@ -1,4 +1,11 @@
-### Hi there!
+### Hey, I'm Jay 👋
+
+Senior Full-Stack Software Engineer at Unison.
+
+Building web applications, APIs, and privacy-focused software.
+
+- [SousVide](https://github.com/crutchcrew/sousvide) — privacy-focused video streaming
+- [Stockpot](https://github.com/MrStnr21/stockpot) — self-hosted AI research & learning
 
 🎧 Mana source<br>
 <a href="https://open.spotify.com/user/defaultUser21">
